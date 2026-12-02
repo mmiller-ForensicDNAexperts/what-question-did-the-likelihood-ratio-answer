@@ -6,7 +6,7 @@
 ### Manuscript Versions
 
 
-| [PDF](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/manuscripts/Which%20Question%20Did%20the%20Likelihood%20Ratio%20Answer.pdf)   
+| [PDF](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/manuscripts/Which%20Question%20Did%20the%20Likelihood%20Ratio%20Answer.pdf) 
 | [WORD](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/manuscripts/Which%20Question%20Did%20the%20Likelihood%20Ratio%20Answer.docx) 
 | [Markdown](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/manuscripts/Which%20Question%20Did%20the%20Likelihood%20Ratio%20Answer.md) 
 
@@ -28,6 +28,6 @@
 ### Calculations
 
 
-| [Run calculations](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/calculations/verify_scope.py) | Reproduce the calculations and generate results |
-| [Check printed values](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/calculations/check_printed.py) | Compare calculated results with the manuscript |
+| [Run calculations](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/calculations/verify_scope.py) | Reproduce the calculations and generate results |  
+| [Check printed values](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/calculations/check_printed.py) | Compare calculated results with the manuscript |  
 | [Calculation inputs](https://github.com/mmiller-ForensicDNAexperts/what-question-did-the-likelihood-ratio-answer/blob/main/calculations/readme.calcs.txt) | Document the frequency inputs and reproducibility method |
